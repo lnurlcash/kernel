@@ -49,8 +49,8 @@ pub const KEY_PATH_LOCKTIME: u32 = 0;
 pub const KEY_PATH_SEQUENCE: u32 = 0xffff_ffff;
 
 /// The Bitcoin Core release this crate's verifier is built from.
-pub const UPSTREAM_TAG: &str = "v31.1";
-pub const UPSTREAM_COMMIT: &str = "9be056a8a72b624dae9623b2f7bded92c2a21c91";
+pub const UPSTREAM_TAG: &str = "v32.2";
+pub const UPSTREAM_COMMIT: &str = "361336edc54e2215eb48f2f0bbd8974327817145";
 
 /// Core's script verification flags.
 pub mod flags {
